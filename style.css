@@ -829,6 +829,65 @@ contact-page h3 {
   padding: 20px;
 
 }
+
+.home-page {
+  --accent: #38bdf8;
+}
+.home-page h3 {
+  text-align: center;
+  color: #ffff00; 
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);  
+}
+.home-page {
+  --accent: #38bdf8;
+  }
+  .home-page h3 {
+  text-align: center;  }
+  
+.home-page h3 {
+  text-align: center;
+  color: #ffff00; 
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);  
+} 
+.home-page section {
+  margin-bottom: 20px;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;   
+} 
+.home-page h2 {
+  text-align: center;
+  color: #00ff00; 
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);  
+} 
+.home-page ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #f1f5f9;
+}
+.home-page li {
+  margin-bottom: 5px;
+} 
+.home-page a {
+  color: #38bdf8;
+  text-decoration: none;
+} 
+.home-page a:hover {
+  text-decoration: underline;
+} 
+.home-page img {
+  display: block;
+  margin: 0 auto;
+  align-items: center;
+
+} 
+.home-page ul li {
+  margin-bottom: 5px;
+}   
+.home-page ul li a {
+  color: #38bdf8;
+  text-decoration: none;
+}   
 .media-page h1 {
   text-align: center;
   color: #00ff00; 
