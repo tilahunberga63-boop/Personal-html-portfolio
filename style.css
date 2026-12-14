@@ -1109,37 +1109,8 @@ contact-page h3 {
 .skills-page table tr:hover {
   background-color: #e0e0e0;
 } 
-.skills-page table caption {
-  caption-side: bottom;
-  text-align: center;
-  padding: 10px;
-  font-style: italic;
-  color: #0b1220;
-} 
-.skills-page table th:first-child,
-.skills-page table td:first-child {
-  border-left: none;
-} 
-.skills-table th:last-child,
-.skills-table td:last-child { 
-  border-right: none;
-} 
-.skills-page table th,
-.skills-page table td {        
-  border: 1px solid #ccc;
-  padding: 10px;
-  text-align: left;
-}     
-.skills-page table th {
-  background-color: #f1f5f9;
-  color: #0b1220;
-}    
-.contact-page table {
-    width: 80%;
-    border-collapse: collapse;
-    margin: 20px auto;
-    background-color: white;
-}
+
+
 .projects-page {
   background-color: #0b1220;  
   color: #f1f5f9;
